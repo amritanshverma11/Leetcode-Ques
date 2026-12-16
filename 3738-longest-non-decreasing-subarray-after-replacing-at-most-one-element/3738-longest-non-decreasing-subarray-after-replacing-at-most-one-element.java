@@ -1,49 +1,28 @@
-
 class Solution {
     public int longestSubarray(int[] nums) {
-        int n = nums.length;
-
-        int[] left = new int[n];
-        int[] right = new int[n];
-
-        left[0] = 1;
-
-        for (int i = 1; i < n; i++) {
-            if (nums[i - 1] <= nums[i])
-                left[i] = left[i - 1] + 1;
-            else
-                left[i] = 1;
-        }
-
-        right[n - 1] = 1;
-
-        for (int i = n - 2; i >= 0; i--) {
-            if (nums[i] <= nums[i + 1])
-                right[i] = right[i + 1] + 1;
-            else
-                right[i] = 1;
-        }
-
-        int ans = 1;
-
-        for (int i = 0; i < n; i++) {
-
-            ans = Math.max(ans, left[i]);
-            
-            if (i > 0)
-                ans = Math.max(ans, left[i - 1] + 1);
-
-            if (i < n - 1)
-                ans = Math.max(ans, right[i + 1] + 1);
-
-            if (i > 0 && i < n - 1 &&
-                nums[i - 1] <= nums[i + 1]) {
-
-                ans = Math.max(ans,
-                    left[i - 1] + 1 + right[i + 1]);
+        int len = nums.length;
+        int[] idxt = new int[len+1];
+        int idx = 1;
+        for(int i = 1; i < len; i++) {
+            if (nums[i-1] > nums[i]) {
+                idxt[idx++] = i;
             }
         }
+        idxt[idx++] = len;
+        
+        if (idx == 2) return len;
 
-        return ans;
+        int max = 0;
+        for(int i = 1; i < idx-1; i++) {
+            int pivot = idxt[i];
+            if ((pivot+1 == idxt[i+1]) || (nums[pivot-1] <= nums[pivot+1]) || (pivot-1 == idxt[i-1]) || (nums[pivot-2] <= nums[pivot])) {
+                max = Math.max(max, idxt[i+1] - idxt[i-1]);
+            }
+            else {
+                max = Math.max(max, idxt[i]-idxt[i-1]+1);
+                max = Math.max(max, idxt[i+1]-idxt[i]+1);
+            }
+        }
+        return max;
     }
 }
