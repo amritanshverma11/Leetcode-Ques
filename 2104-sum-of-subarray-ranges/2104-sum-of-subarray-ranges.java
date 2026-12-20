@@ -1,56 +1,48 @@
 
 class Solution {
     public long subArrayRanges(int[] nums) {
-        return sumMax(nums) - sumMin(nums);
-    }
 
-    long sumMax(int[] nums) {
         int n = nums.length;
-        long sum = 0;
-        Stack<Integer> st = new Stack<>();
 
-        for (int i = 0; i <= n; i++) {
-            while (!st.isEmpty() &&
-                  (i == n || nums[st.peek()] < nums[i])) {
+        long sumMax = 0;
+        long sumMin = 0;
 
-                int mid = st.pop();
+        // Calculate contribution of maximum elements
+        for (int i = 0; i < n; i++) {
 
-                int left = st.isEmpty() ? -1 : st.peek();
-                int right = i;
-
-                long count = (long)(mid - left) * (right - mid);
-
-                sum += count * nums[mid];
+            int left = i - 1;
+            while (left >= 0 && nums[left] <= nums[i]) {
+                left--;
             }
 
-            st.push(i);
-        }
-
-        return sum;
-    }
-
-    long sumMin(int[] nums) {
-        int n = nums.length;
-        long sum = 0;
-        Stack<Integer> st = new Stack<>();
-
-        for (int i = 0; i <= n; i++) {
-            while (!st.isEmpty() &&
-                  (i == n || nums[st.peek()] > nums[i])) {
-
-                int mid = st.pop();
-
-                int left = st.isEmpty() ? -1 : st.peek();
-                int right = i;
-
-                long count = (long)(mid - left) * (right - mid);
-
-                sum += count * nums[mid];
+            int right = i + 1;
+            while (right < n && nums[right] < nums[i]) {
+                right++;
             }
 
-            st.push(i);
+            long count = (long)(i - left) * (right - i);
+
+            sumMax += count * nums[i];
         }
 
-        return sum;
+        // Calculate contribution of minimum elements
+        for (int i = 0; i < n; i++) {
+
+            int left = i - 1;
+            while (left >= 0 && nums[left] >= nums[i]) {
+                left--;
+            }
+
+            int right = i + 1;
+            while (right < n && nums[right] > nums[i]) {
+                right++;
+            }
+
+            long count = (long)(i - left) * (right - i);
+
+            sumMin += count * nums[i];
+        }
+
+        return sumMax - sumMin;
     }
 }
