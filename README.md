@@ -352,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0504-base-7](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0836-rectangle-overlap) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1154-day-of-the-year](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/1154-day-of-the-year) |
@@ -435,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0461-hamming-distance](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0476-number-complement) |
 | [0645-set-mismatch](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0693-binary-number-with-alternating-bits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/1486-xor-operation-in-an-array) |
@@ -619,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/1202-smallest-string-with-swaps) |
 ## Euclidean Algorithm
 |  |
@@ -657,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/amritanshverma11/Leetcode-Ques/tree/master/1202-smallest-string-with-swaps) |
 ## Matrix
 |  |
