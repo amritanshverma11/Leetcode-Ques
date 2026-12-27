@@ -1,30 +1,14 @@
 class Solution {
-    public int longestOnes(int[] n, int k)
-    {
-        int m=0;
-        int x=0,f=0;
-        int a=0;
-        int t=0;
-        for(int i=0;i<n.length;i++)
-        {
-            if(n[i]==0)
-            {
-                a++;
-                if(a==1)x=i;
-                if(a<=k)
-                f++;
-                else
-                {
-                    a=0;
-                    m= Math.max(m,f);
-                    f=0;
-                    i=x;
-                }
-
+    public int longestOnes(int[] nums, int k) {
+        int left = 0, zeros = 0, best = 0;
+        for (int right = 0; right < nums.length; right++) {
+            if (nums[right] == 0) zeros++;
+            while (zeros > k) {
+                if (nums[left] == 0) zeros--;
+                left++;
             }
-            else f++;
+            best = Math.max(best, right - left + 1);
         }
-         m= Math.max(m,f);
-         return m;
+        return best;
     }
 }
