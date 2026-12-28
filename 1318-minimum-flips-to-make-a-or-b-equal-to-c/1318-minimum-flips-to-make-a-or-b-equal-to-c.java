@@ -9,9 +9,9 @@ class Solution {
         {
             if((x&1)==1)f++;
             x=x>>1;
-            o=0;
+        
         }
-        while(o==0&&s>0)
+        while(s>0)
         {
             if(((s&1)==1)&&((c&1)==0))
             f++;
